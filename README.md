@@ -1,5 +1,12 @@
-# wm_lng_c
+# wm_dev_lng_c_includes
+
 C language tools
+
+* Home
+
+https://github.com/wenuam/wm_dev_lng_c_includes
+
+## Naming convention
 
 | Type	| Prefix	| Example	| Explanation	|
 | :--- | :--- | :--- | :--- | 
